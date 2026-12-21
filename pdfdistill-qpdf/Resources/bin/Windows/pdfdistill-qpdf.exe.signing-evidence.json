@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "miyako/pdfdistill-qpdf",
+    "repository_id": "1438644504",
+    "owner_id": "1725068",
+    "workflow_ref": "miyako/pdfdistill-qpdf/.github/workflows/windows-signing.yml@refs/heads/main",
+    "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
+    "ref": "refs/heads/main",
+    "event": "workflow_dispatch",
+    "commit": "47c1ba6edf2326f2e7b5b9ad198cef92f31e8dcc",
+    "run_id": "50806798254",
+    "run_attempt": "1",
+    "artifact_id": "17441030303",
+    "artifact_sha256": "91672687810c0df5e80b424a09b755b4e48b6da60655aaba10559b3ede69084d",
+    "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
+    "policy_sha": "41132f589e51616b4af1364d51e6e44654432d99"
+  },
+  "files": [
+    {
+      "path": "pdfdistill-qpdf.exe",
+      "original_sha256": "cd2df0d931ce3fdf2cbedf04737ea5767d244a7c5348ea49abde96a3a1dd3034",
+      "signed_sha256": "a223e9aaaebde6a62511a47451b3e067a38301641bae6a0b9e698ef11f5e7735",
+      "signature": {
+        "path": "pdfdistill-qpdf.exe",
+        "valid": true,
+        "subject": "CN=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, O=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, L=\u6e0b\u8c37\u533a, S=Tokyo-to, C=JP",
+        "profile_eku": "1.3.6.1.4.1.311.97.463203905.194164305.189419576.777365369",
+        "signer_thumbprint": "C87CB94F2547B2118B3CE034B23F8AB542A0E001",
+        "signer_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270",
+        "timestamped": true,
+        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "timestamp_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270"
+      }
+    }
+  ]
+}
