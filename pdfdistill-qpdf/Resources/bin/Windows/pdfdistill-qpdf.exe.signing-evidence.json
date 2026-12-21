@@ -8,19 +8,19 @@
     "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
     "ref": "refs/heads/main",
     "event": "workflow_dispatch",
-    "commit": "d5e64febbf8148eaeabe7e6a4600b474b070e4e9",
-    "run_id": "50782597266",
+    "commit": "674476805015c3199866482ed0f4c9795fb76841",
+    "run_id": "50797284249",
     "run_attempt": "1",
-    "artifact_id": "17430375766",
-    "artifact_sha256": "4793ecaa77246e043db28d25f8865494da26dd58171ff366294d192b4f6d7a32",
+    "artifact_id": "17434739937",
+    "artifact_sha256": "38ad6f2efa42c7a8885f39a528f75831122b748e7e4787fd981f2816830fd75b",
     "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
-    "policy_sha": "4abaf035cb176695cda5e8fb44e8f2fd268512f9"
+    "policy_sha": "41132f589e51616b4af1364d51e6e44654432d99"
   },
   "files": [
     {
       "path": "pdfdistill-qpdf.exe",
-      "original_sha256": "8901837a1ec24de2a4fef9c37fbe497d1af8f23530721fbd7f7096586ef86e25",
-      "signed_sha256": "2281938dd56d7bea000836952359a49b3f58125fffb52fe41777975c11bd4929",
+      "original_sha256": "53748e4913e3f4217db14adaf7c0d63942f04644d2fce89676d3f54b9b78fb48",
+      "signed_sha256": "33f28d9f92018a37638f1302f75b85bc10a749d9bd6763871493de54608bfacd",
       "signature": {
         "path": "pdfdistill-qpdf.exe",
         "valid": true,
