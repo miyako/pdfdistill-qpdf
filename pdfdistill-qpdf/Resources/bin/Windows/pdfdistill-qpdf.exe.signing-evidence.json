@@ -8,28 +8,28 @@
     "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
     "ref": "refs/heads/main",
     "event": "workflow_dispatch",
-    "commit": "c1d51963dff0b353c4dded3a568fa6d138f57724",
-    "run_id": "49755106569",
+    "commit": "d5e64febbf8148eaeabe7e6a4600b474b070e4e9",
+    "run_id": "50782597266",
     "run_attempt": "1",
-    "artifact_id": "16978251695",
-    "artifact_sha256": "2cc863fd06d2c80f062f4f08e2bc8e4e61e24372e6848fb2b033eeee23547ea0",
+    "artifact_id": "17430375766",
+    "artifact_sha256": "4793ecaa77246e043db28d25f8865494da26dd58171ff366294d192b4f6d7a32",
     "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
-    "policy_sha": "04844fd43bea94c68ab62630c9a97e854b140da2"
+    "policy_sha": "4abaf035cb176695cda5e8fb44e8f2fd268512f9"
   },
   "files": [
     {
       "path": "pdfdistill-qpdf.exe",
-      "original_sha256": "d1c93fed63db43748ace55f3ffd253469c5170467d963a4ed0d7499eb9b8346f",
-      "signed_sha256": "8901837a1ec24de2a4fef9c37fbe497d1af8f23530721fbd7f7096586ef86e25",
+      "original_sha256": "8901837a1ec24de2a4fef9c37fbe497d1af8f23530721fbd7f7096586ef86e25",
+      "signed_sha256": "2281938dd56d7bea000836952359a49b3f58125fffb52fe41777975c11bd4929",
       "signature": {
         "path": "pdfdistill-qpdf.exe",
         "valid": true,
         "subject": "CN=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, O=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, L=\u6e0b\u8c37\u533a, S=Tokyo-to, C=JP",
         "profile_eku": "1.3.6.1.4.1.311.97.463203905.194164305.189419576.777365369",
-        "signer_thumbprint": "87A4468E9C564453AE0B2AC14E37C4844F54196E",
+        "signer_thumbprint": "C87CB94F2547B2118B3CE034B23F8AB542A0E001",
         "signer_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270",
         "timestamped": true,
-        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
         "timestamp_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270"
       }
     }
