@@ -8,19 +8,19 @@
     "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
     "ref": "refs/heads/main",
     "event": "workflow_dispatch",
-    "commit": "d5e64febbf8148eaeabe7e6a4600b474b070e4e9",
-    "run_id": "50782597266",
+    "commit": "674476805015c3199866482ed0f4c9795fb76841",
+    "run_id": "50797284249",
     "run_attempt": "1",
-    "artifact_id": "17430375766",
-    "artifact_sha256": "4793ecaa77246e043db28d25f8865494da26dd58171ff366294d192b4f6d7a32",
+    "artifact_id": "17434739937",
+    "artifact_sha256": "38ad6f2efa42c7a8885f39a528f75831122b748e7e4787fd981f2816830fd75b",
     "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
-    "policy_sha": "4abaf035cb176695cda5e8fb44e8f2fd268512f9"
+    "policy_sha": "41132f589e51616b4af1364d51e6e44654432d99"
   },
   "files": [
     {
       "path": "pdfdistill-qpdf-arm64.exe",
-      "original_sha256": "3a1398cb424c54e3a74b1c23b84ee48c44b264de0f8b8916517043368df7dddf",
-      "signed_sha256": "b419ee092828dac28831b5d5dff640ea01e5e1bb3b3edb1cffa6fafb02b8762e",
+      "original_sha256": "6d607bd848261a6327f5021f677037a7f6c956cda93d8335e6a9f5dd81da668d",
+      "signed_sha256": "2c5857640d727ef5439952e3c7676591708f1aaaf4dc65313dcfd497c8e3634d",
       "signature": {
         "path": "pdfdistill-qpdf-arm64.exe",
         "valid": true,
@@ -29,7 +29,7 @@
         "signer_thumbprint": "C87CB94F2547B2118B3CE034B23F8AB542A0E001",
         "signer_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270",
         "timestamped": true,
-        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
         "timestamp_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270"
       }
     }
